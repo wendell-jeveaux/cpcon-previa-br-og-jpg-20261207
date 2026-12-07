@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Previa noindex. Nao e producao.
